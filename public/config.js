@@ -1,6 +1,6 @@
 // EDIT DI SINI. icon/logo boleh emoji ('🦺') atau gambar ('icons/apd.png')
 const CONFIG = {
-  logo: 'icons/reminder.png',
+  logo: 'icons/logo.png',
   sapaan: 'Halo, Tim HSE',
   subjudul: 'HSE Safety',
   menu: [
