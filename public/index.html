@@ -1,10 +1,13 @@
 <!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HSE Safety</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com/3.4.17"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
-<style>body{font-family:Inter,sans-serif;background:radial-gradient(circle at 80% 0,#3b2f1c,#0b1220 55%) fixed #0b1220;color:#f8fafc}h1,h2{font-family:'Playfair Display',serif}.card{background:#ffffff12;border:1px solid #ffffff26;backdrop-filter:blur(12px);border-radius:16px;padding:16px;margin:16px 0}input,select{background:#0f172a;border:1px solid #ffffff30;border-radius:12px;padding:8px;width:100%}button{border-radius:99px;padding:8px 16px;border:1px solid #d9b36c}.gold,.on{background:#d9b36c;color:#0b1220}td,th{padding:8px;text-align:left;border-bottom:1px solid #ffffff20;white-space:nowrap}</style>
-<body class="max-w-5xl mx-auto p-4"><h1 class="text-3xl">HSE <span class="text-[#d9b36c]">Safety</span></h1>
-<nav id="nav" class="flex gap-2 overflow-x-auto my-3"></nav><p id="msg" class="text-amber-300"></p><main id="main"></main>
-<script src="app.js"></script></body></html>
+<style>body{font-family:Montserrat,sans-serif;background:#eef4ff;color:#0f172a}h2{font-weight:700}.card{background:#fff;border-radius:24px;padding:16px;margin:16px 0;box-shadow:0 6px 18px #1e3a6622}input,select{background:#fff;border:1px solid #bbd3fa;border-radius:12px;padding:8px;width:100%}button{border-radius:99px;padding:8px 16px;border:1px solid #1d72f3}.gold,.on{background:#1d72f3;color:#fff}td,th{padding:8px;text-align:left;border-bottom:1px solid #e2e8f0;white-space:nowrap}.tile{border:0;border-radius:16px;background:#bbd3fa;padding:10px 2px;font-size:11px;font-weight:600;min-width:0}.tile.on{background:#12233f}.tile:active{transform:scale(.95)}.ic{display:flex;height:40px;align-items:center;justify-content:center;font-size:30px}.ic img{max-height:40px}</style>
+<body class="max-w-2xl mx-auto px-4 pb-28">
+<header class="-mx-4 px-5 pt-6 pb-16 text-white flex items-center gap-3 rounded-b-3xl" style="background:linear-gradient(135deg,#1e3a66,#4a90e2)"><div id="logo" class="ic w-12 !h-12 rounded-full bg-[#12233f]"></div><div><h1 id="sapaan" class="text-2xl font-bold"></h1><p id="sub" class="text-sm"></p></div></header>
+<section id="summary" class="rounded-3xl p-5 -mt-10 text-white bg-[#12233f] shadow-lg">Memuat…</section>
+<h2 class="mt-5 mb-3 text-lg">Menu Utama</h2><nav id="nav" class="grid grid-cols-4 gap-3"></nav><p id="msg" class="text-blue-700 my-2"></p><main id="main" class="scroll-mt-4"></main>
+<div class="fixed bottom-0 inset-x-0 bg-white shadow-[0_-4px_16px_#1e3a6622] flex justify-around items-center py-2 text-2xl"><button class="!border-0" data-go="">🏠</button><button class="!border-0" data-go="Stock">📦</button><button class="gold -mt-8 w-16 h-16" data-go="Request">➕</button><button class="!border-0" data-go="List">📊</button></div>
+<script src="config.js"></script><script src="app.js"></script></body></html>
